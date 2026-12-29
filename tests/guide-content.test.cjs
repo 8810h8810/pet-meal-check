@@ -50,10 +50,10 @@ test('translation scripts load in dependency order and are deferred', () => {
 });
 test('guide links retain app and policy routes on root and project hosting', () => {
   const links = [...body.matchAll(/href="([^"]+)"/g)].map(m => m[1]);
-  assert.deepEqual(links, ['../','../cat/','../about/','../privacy/']);
+  assert.deepEqual(links, ['https://8810h8810.github.io/guide/paper-or-phone/','../','../cat/','../about/','../privacy/']);
   for (const base of ['https://example.test/','https://example.test/pet-meal-check/']) {
     const resolved = links.map(link => new URL(link, `${base}guide/`).href);
-    assert.deepEqual(resolved, ['', 'cat/', 'about/', 'privacy/'].map(p => base+p));
+    assert.deepEqual(resolved, ['https://8810h8810.github.io/guide/paper-or-phone/', ...['', 'cat/', 'about/', 'privacy/'].map(p => base+p)]);
   }
 });
 test('guide remains read-only and does not load chart or analytics engines', () => {
