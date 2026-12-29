@@ -1,4 +1,4 @@
-const CACHE = 'pet-meal-pwa-v17-practical-guide';
+const CACHE = 'pet-meal-pwa-v18-paper-guide-path';
 const ROOT = new URL('./', self.location.href);
 const ASSETS = [
   './guide/', './guide/index.html', './guide/translations.js',
